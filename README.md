@@ -15,4 +15,4 @@ Open `stage1_temple_core (2).html` in a browser (Three.js loads from cdnjs). A s
 ## Roadmap
 Later stages (such as the surrounding royal capital) are planned but not yet built. See also [temple-3d](https://github.com/shreeyasriram10/temple-3d), a related generic Dravidian temple model.
 
-Built by [Shreeya S](https://github.com/shreeyasriram10). License: not yet specified.
+Built by [Shreeya S](https://github.com/shreeyasriram10). License: [MIT](LICENSE).
